@@ -1,0 +1,9 @@
+# Fashion-MNIST dataset — downloaded by scripts/download_data.py, never committed
+data/
+*.gz
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+*.npz

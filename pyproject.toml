@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlp-from-scratch"
+version = "1.0.0"
+description = "Multilayer perceptron from scratch in NumPy (784->128 ReLU->10 softmax) trained on Fashion-MNIST with hand-written backpropagation and Adam."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.26", "matplotlib>=3.8"]
+
+[project.scripts]
+mlp = "mlp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
